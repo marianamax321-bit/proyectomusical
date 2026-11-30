@@ -22,7 +22,7 @@ body {
     text-align: center;
 }
 
-/* Letra más delgada y estilizada como en la imagen (font-weight cambiado a 600) */
+
 .hero h1 {
     color: rgba(255, 255, 255, 0.65);
     font-size: 4.5rem;
@@ -31,7 +31,7 @@ body {
     text-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
 }
 
-/* Color blanco puro solo para la palabra "MUSIC" */
+
 .hero h1 .white-text {
     color: #ffffff;
 }
